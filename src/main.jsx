@@ -3,7 +3,7 @@ import React, { useState } from "react";
 import { createRoot } from "react-dom/client";
 import "./styles.css";
 
-const WHATSAPP_NUMBER = "918861064303";
+const WHATSAPP_NUMBER = "917892116353";
 
 const products = {
   mask: {
@@ -254,7 +254,7 @@ function Footer({ openWhatsApp }) {
       <div className="footerBrand"><h3>Amogh<span>Veda</span></h3><p>Nature. Ayurveda. You.</p><p>Inspired by Ayurveda. Crafted with care.<br/>For healthy hair & a better you.</p><div className="socialIcons">◎ f ☘</div></div>
       <div><h4>Quick Links</h4><a href="#home">Home</a><a href="#products">Products</a><a href="#ingredients">Ingredients</a><a href="#how-to-use">How to Use</a><a href="#contact">Contact</a></div>
       <div><h4>Our Products</h4><a href="#products">Hair Mask</a><a href="#products">Herbal Shampoo</a><a href="#products">Combo Pack</a></div>
-      <div><h4>Contact Us</h4><p>✉ care@amoghveda.com</p><p>☏ +91 88610 64303</p><p>🌐 www.amoghveda.com</p><button className="footerBtn" onClick={() => openWhatsApp()}>Order on WhatsApp</button></div>
+      <div><h4>Contact Us</h4><p>✉ care@amoghveda.com</p><p>☏ +91 7892116353</p><p>🌐 www.amoghveda.com</p><button className="footerBtn" onClick={() => openWhatsApp()}>Order on WhatsApp</button></div>
     </footer>
   );
 }
