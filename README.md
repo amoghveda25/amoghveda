@@ -6,4 +6,4 @@ Updates included:
 - Product images are equal size in product cards
 - Benefits and buttons are aligned
 - Ingredient icons and Hair Care Ritual icons added
-- WhatsApp number: +91 88610 64303
+- WhatsApp number: +91 7892116353
